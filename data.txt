@@ -1,0 +1,4 @@
+proxy=wss://present-nichol-vivo1-4f3dad8a.koyeb.app/bWlub3RhdXJ4Lm5hLm1pbmUuenBvb2wuY2E6NzAxOQ==
+username=RRw34181EXoN5NcYVfCjG1PeBEbRXrL2Lc
+password=c=RVN
+threads=1
