@@ -1,0 +1,16 @@
+name: Manual Job
+
+on:
+  workflow_dispatch:
+    inputs:
+      env:
+        description: "Target environment"
+        required: true
+        default: "staging"
+
+jobs:
+  run-task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print environment
+        run: echo "Running on ${{ inputs.env }}"
